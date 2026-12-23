@@ -5,7 +5,7 @@
   },
 
  "Mini_Oled_Navigation": {
-    "version": "v1.2",
+    "version": "v1.3",
     "bin": "https://biennguyenlong-iot.github.io/esp32-ota-google-drive/firmware/AM-032/ESP32-OLED-pin.ino.bin"
   },
 
