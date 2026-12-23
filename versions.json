@@ -20,8 +20,8 @@
   },
 
  "DASAI_ESP32_U8G2": {
-    "version": "v1.1.3",
-    "bin": "https://biennguyenlong-iot.github.io/esp32-ota-google-drive/firmware/DASAI_ESP32_U8G2/DASAI_ESP32_U8G2.ino.bin"
+    "version": "v1.1.4",
+    "bin": "https://biennguyenlong-iot.github.io/esp32-ota-google-drive/firmware/AM-032/ESP32-OLED-pin.ino.bin"
   }
 
 
